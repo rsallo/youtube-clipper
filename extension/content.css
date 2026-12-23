@@ -41,4 +41,10 @@
 #ytclip-panel .ytclip-status:not(:empty) { margin-top: 8px; }
 #ytclip-panel .ytclip-status[data-kind="error"] { color: #ff9d9d; }
 #ytclip-panel .ytclip-status[data-kind="done"] { color: #8fe39b; }
-#ytclip-toggle { font-size: 22px; text-align: center; vertical-align: top; }
+#ytclip-toggle.ytp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  line-height: 1;
+}
