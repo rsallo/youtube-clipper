@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Clipper",
+  "version": "0.1.0",
+  "description": "Mark a start and end while watching YouTube and save the clip to your Downloads folder.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3ZONBStDcwpAjHdB3TWobjdoiOC/uWCMXb00y1Sx7YYYoWW4BnpzwjERy1Pu+rDsItOAqiV1kbPpfT9gKc58T6Uv+9YaLQjN4ZGCFbO/42Bt0SjyUAAb49/d7wNwl4Oq0eRc6ZBhute+DI5aIhWe5Vube5S4bXy/GfVkgyuL7KKvngCRnFDXHDOxqeiBruzP8wOvtwSAO1/hU7SXsydqcjI2uO3fh7wwhWHEQGKIYxeUd96Ltz4nPmlKC/zK3gviJbCCovdp/6IKpIo5rN3at4fqPvdPPY+1iPBdKWJsyl0Wjg5/2aR55LYFPIA+5Epk3aoPLJJkRhkYlrJ7HG6QvQIDAQAB",
+  "permissions": ["nativeMessaging"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Toggle the clip panel" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
